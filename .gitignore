@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+backend/uploads/*
+!backend/uploads/.gitkeep
+training/dataset/
+training/
+
+*.log
+.vscode/
+.idea/
